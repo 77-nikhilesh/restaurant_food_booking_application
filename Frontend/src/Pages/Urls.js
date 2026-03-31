@@ -1,0 +1,1 @@
+export const base_url="https://restaurant-application-2.onrender.com"
