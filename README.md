@@ -25,6 +25,31 @@ A full-stack web application that allows users to browse food items, manage cart
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/login.png" width="700"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/home.png" width="700"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/menu.png" width="700"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/cart.png" width="700"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/contact.png" width="700"/>
+</p>
+
+---
+
+
 ## 📊 Project Highlights
 
 * Managed **100+ menu items** across **10+ food categories** by integrating MongoDB collections with RESTful APIs.
